@@ -95,9 +95,9 @@
                             <br />
                             @foreach (var source in Publication.SourceDocuments)
                             {
-                                @if (!string.IsNullOrEmpty(source.Cuid))
+                                @if (source.Id!= 0)
                                 {
-                                    <a asp-page="/Document" asp-route-cuid="@source.Cuid" asp-route-id="@source.Id" target="_blank" rel="noopener" title="Ouvrir le document dans un nouvel onglet">@source.Name</a>
+                                    <a asp-page="/Document" asp-route-id="@source.Id" target="_blank" rel="noopener" title="Ouvrir le document dans un nouvel onglet">@source.Name</a>
                                 }
                                 else if (source.OpenDocumentLink != null)
                                 {
