@@ -22,6 +22,9 @@ public sealed class BoPublication
     public string? SourceDocumentName { get; set; }
     public string? SourceDocumentOpenLink { get; set; }
 
+    /// <summary>Ensemble des documents inclus dans la publication (SI_PUBLICATION_DOCUMENTS), avec leur nom.</summary>
+    public List<BoSourceDocument> SourceDocuments { get; set; } = new();
+
     /// <summary>ID du rapport fournissant les destinataires dynamiques (SI_ON_READ_RECIPIENTS / SI_OBJID).</summary>
     public int? RecipientsProviderDocumentId { get; set; }
     public string? RecipientsProviderDocumentName { get; set; }

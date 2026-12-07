@@ -205,8 +205,12 @@ public sealed class BoAuditCache : IBoAuditCache
         publication.LastRunTime = BoPlatformClient.ParseBoDate(GetString(entry, "SI_LAST_RUN_TIME"));
         publication.LastSuccessfulInstanceId = (int?)GetNumber(entry, "SI_LAST_SUCCESSFUL_INSTANCE_ID");
 
-        // Rapport source utilisé par la publication (SI_PUBLICATION_DOCUMENTS)
+        // Rapports sources utilisés par la publication (SI_PUBLICATION_DOCUMENTS) : le premier
+        // alimente les champs de compatibilité SourceDocument*.
         var sourceIds = ReadIndexedIds(entry, "SI_PUBLICATION_DOCUMENTS");
+        publication.SourceDocuments = sourceIds
+            .Select(id => new BoSourceDocument { Id = id })
+            .ToList();
         publication.SourceDocumentId = sourceIds.FirstOrDefault();
 
         // Rapport fournisseur des destinataires dynamiques (SI_PUBLICATION_EVENT_HANDLERS / SI_ON_READ_RECIPIENTS)
@@ -323,8 +327,9 @@ public sealed class BoAuditCache : IBoAuditCache
     /// destinataires dynamiques le nom et le dossier de chaque rapport source (requêtes infostore).</summary>
     private async Task LoadSourceDocumentsAsync(string token, BoPublication publication, CancellationToken ct)
     {
-        var ids = new List<int>();
-        if (publication.SourceDocumentId != null) ids.Add(publication.SourceDocumentId.Value);
+        var ids = publication.SourceDocuments.Select(s => s.Id).ToList();
+        if (publication.SourceDocumentId != null && !ids.Contains(publication.SourceDocumentId.Value))
+            ids.Add(publication.SourceDocumentId.Value);
         if (publication.RecipientsProviderDocumentId != null
             && !ids.Contains(publication.RecipientsProviderDocumentId.Value))
             ids.Add(publication.RecipientsProviderDocumentId.Value);
@@ -343,13 +348,23 @@ public sealed class BoAuditCache : IBoAuditCache
         {
             var obj = await LoadObjectAsync(id);
             if (obj == null) continue;
-            if (publication.SourceDocumentId == id)
-            {
-                publication.SourceDocumentName = obj.Name;
-                publication.SourceDocumentOpenLink = obj.OpenDocumentLink;
-            }
             if (publication.RecipientsProviderDocumentId == id)
                 publication.RecipientsProviderDocumentName = obj.Name;
+        }
+
+        // Documents inclus : nom et lien OpenDocument de chacun ; le premier alimente aussi
+        // les champs SourceDocumentName / SourceDocumentOpenLink.
+        foreach (var source in publication.SourceDocuments)
+        {
+            var obj = await LoadObjectAsync(source.Id);
+            if (obj == null) continue;
+            source.Name = obj.Name;
+            source.OpenDocumentLink = obj.OpenDocumentLink;
+        }
+        if (publication.SourceDocuments.FirstOrDefault(s => s.Name != null) is { } first)
+        {
+            publication.SourceDocumentName ??= first.Name;
+            publication.SourceDocumentOpenLink ??= first.OpenDocumentLink;
         }
 
         // Destinataires dynamiques : nom du rapport source et nom de son dossier parent
@@ -738,12 +753,28 @@ public sealed class BoAuditCache : IBoAuditCache
         }
     }
 
+    /// <summary>Lit les identifiants d'un bloc indexé ("1", "2", ...) de valeurs numérotées ou d'un tableau,
+    /// ex. SI_PUBLICATION_DOCUMENTS. Contrairement à ReadArray, les valeurs sont des scalaires.</summary>
     private static List<int> ReadIndexedIds(JsonElement element, string property)
-        => ReadArray(element, property)
-            .Select(v => v.ValueKind == JsonValueKind.Number && v.TryGetInt32(out var i) ? i : (int?)null)
-            .Where(i => i != null)
-            .Select(i => i!.Value)
-            .ToList();
+    {
+        if (!element.TryGetProperty(property, out var value)) return new List<int>();
+
+        if (value.ValueKind == JsonValueKind.Object)
+            return value.EnumerateObject()
+                .Where(p => !p.NameEquals("SI_TOTAL"))
+                .Select(p => p.Value)
+                .Where(v => v.ValueKind == JsonValueKind.Number && v.TryGetInt32(out _))
+                .Select(v => v.GetInt32())
+                .ToList();
+
+        if (value.ValueKind == JsonValueKind.Array)
+            return value.EnumerateArray()
+                .Where(v => v.ValueKind == JsonValueKind.Number && v.TryGetInt32(out _))
+                .Select(v => v.GetInt32())
+                .ToList();
+
+        return new List<int>();
+    }
 
     private static void AddIfPresent(List<string> target, string label, string? value)
     {

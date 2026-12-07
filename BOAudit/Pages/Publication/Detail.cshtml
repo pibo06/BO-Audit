@@ -89,7 +89,25 @@
                 <div class="card-body">
                     <h2 class="h6 text-muted">Rapport utilisé</h2>
                     <p class="small">
-                        @if (Publication.SourceDocumentName != null)
+                        @if (Publication.SourceDocuments.Count > 0)
+                        {
+                            <strong>Rapport(s) de publication : </strong>
+                            <br />
+                            @foreach (var source in Publication.SourceDocuments)
+                            {
+                                @if (source.OpenDocumentLink != null)
+                                {
+                                    <a href="@source.OpenDocumentLink" target="_blank" rel="noopener">@source.Name</a>
+                                }
+                                else
+                                {
+                                    @source.Name
+                                }
+                                <span class="text-muted">(ID @source.Id)</span>
+                                <br />
+                            }
+                        }
+                        else if (Publication.SourceDocumentName != null)
                         {
                             <strong>Rapport de publication : </strong>
                             @if (Publication.SourceDocumentOpenLink != null)
