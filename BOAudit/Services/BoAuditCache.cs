@@ -281,8 +281,15 @@ public sealed class BoAuditCache : IBoAuditCache
                 publication.UsesDynamicSmtpRecipients = true;
                 continue;
             }
-            if (value.Contains('@') && !publication.StaticEmails.Contains(value, StringComparer.OrdinalIgnoreCase))
-                publication.StaticEmails.Add(value);
+            if (value != null && value.Contains('@'))
+            {
+                var dests = value.Split(",");
+                foreach (var dest in dests)
+                {
+                    if (!publication.StaticEmails.Contains(dest, StringComparer.OrdinalIgnoreCase))
+                    { publication.StaticEmails.Add(dest); }
+                }
+            }
         }
     }
 
@@ -295,8 +302,16 @@ public sealed class BoAuditCache : IBoAuditCache
                 planification.UsesDynamicSmtpRecipients = true;
                 continue;
             }
-            if (value.Contains('@') && !planification.StaticEmails.Contains(value, StringComparer.OrdinalIgnoreCase))
-                planification.StaticEmails.Add(value);
+            if (value != null && value.Contains('@'))
+            {
+                var dests = value.Split(",");
+                foreach (var dest in dests)
+                {
+                    if (!planification.StaticEmails.Contains(dest, StringComparer.OrdinalIgnoreCase))
+                    { planification.StaticEmails.Add(dest); }
+                }
+            }
+
         }
     }
 
@@ -452,22 +467,16 @@ public sealed class BoAuditCache : IBoAuditCache
         try
         {
             await throttle.WaitAsync(ct);
+            if (planification.Id == 480145)
+            {
+                var t = 1;
+            }
             try
             {
-                const string select = "SELECT TOP 20 SI_ID,SI_NAME,SI_STARTTIME,SI_ENDTIME,SI_SCHEDULE_STATUS";
-                var where = $"WHERE SI_INSTANCE=1 AND SI_KIND in ('Webi','Pdf') AND SI_PARENTID = {planification.Id}";
+                string select = $"SELECT TOP 20 * FROM CI_INFOOBJECTS WHERE SI_INSTANCE=1 AND SI_KIND in ('Webi','Pdf') AND SI_PARENTID = {planification.Id}";
 
                 List<JsonElement> entries;
-                try
-                {
-                    entries = await _bo.CmsQueryAsync(token, select + ",SCHEDULING_INFO.SI_DESTINATIONS FROM CI_INFOOBJECTS " + where, ct);
-                }
-                catch (Exception ex)
-                {
-                    // Certains CMS refusent les propriétés imbriquées dans le SELECT : nouvelle tentative sans.
-                    _logger.LogDebug(ex, "Requête avec destinations refusée pour la planification {Id}", planification.Id);
-                    entries = await _bo.CmsQueryAsync(token, select + " FROM CI_INFOOBJECTS " + where, ct);
-                }
+                entries = await _bo.CmsQueryAsync(token, select, ct);
 
                 // Destinataires effectifs par instance (destinations SMTP du SCHEDULING_INFO de l'instance).
                 var emailsParInstance = new Dictionary<int, List<string>>();

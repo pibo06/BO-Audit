@@ -2,14 +2,13 @@
 @model IndexModel
 @using BOAudit.Models
 @{
-    ViewData["Title"] = "Suivi des publications BO";
+    ViewData["Title"] = "Audit BO";
     var isRecipients = string.Equals(Model.View, "destinataires", StringComparison.OrdinalIgnoreCase);
     var isPlanifications = string.Equals(Model.View, "planifications", StringComparison.OrdinalIgnoreCase);
 }
 
 <div class="container">
-    <h1 class="mb-1">Suivi des publications BO</h1>
-    <p class="text-muted">Publications, destinataires, planning et état des envois SAP BusinessObjects.</p>
+    <h1 class="mb-1">@(isRecipients ? "Destinataires" : isPlanifications ? "Planifications" : "Publications")</h1>
 
     @if (TempData["SuccessMessage"] is string ok)
     {
@@ -228,7 +227,7 @@
                                     }
                                     else
                                     {
-                                        <strong>Non trouvé en base</strong>
+                                        <strong>??</strong>
                                     }
                                 </td>
                                 <td>@(recipient.Prenom ?? "—")</td>
