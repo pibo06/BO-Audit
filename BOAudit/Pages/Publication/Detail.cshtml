@@ -95,7 +95,11 @@
                             <br />
                             @foreach (var source in Publication.SourceDocuments)
                             {
-                                @if (source.OpenDocumentLink != null)
+                                @if (!string.IsNullOrEmpty(source.Cuid))
+                                {
+                                    <a asp-page="/Document" asp-route-cuid="@source.Cuid" asp-route-id="@source.Id" target="_blank" rel="noopener" title="Ouvrir le document dans un nouvel onglet">@source.Name</a>
+                                }
+                                else if (source.OpenDocumentLink != null)
                                 {
                                     <a href="@source.OpenDocumentLink" target="_blank" rel="noopener">@source.Name</a>
                                 }
@@ -138,9 +142,7 @@
                 <div class="card-body">
                     <h2 class="h6 text-muted">Informations</h2>
                     <ul class="list-unstyled small mb-0">
-                        <li>
-                            ID : <a asp-page="/Document" asp-route-id="@Publication.Id" target="_blank" rel="noopener" title="Ouvrir le document dans un nouvel onglet">@Publication.Id</a>
-                        </li>
+                        <li>ID : @Publication.Id</li>
                         <li>CUID : @Publication.Cuid</li>
                         <li>Auteur : @Publication.Author</li>
                         <li>Type : Publication</li>

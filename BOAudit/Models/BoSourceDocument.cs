@@ -5,6 +5,7 @@ public sealed class BoSourceDocument
 {
     public int Id { get; set; }
     public string? Name { get; set; }
+    public string? Cuid { get; set; }
 
     /// <summary>Lien OpenDocument (visualisation du document dans BO launchpad).</summary>
     public string? OpenDocumentLink { get; set; }

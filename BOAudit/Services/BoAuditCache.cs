@@ -359,6 +359,7 @@ public sealed class BoAuditCache : IBoAuditCache
             var obj = await LoadObjectAsync(source.Id);
             if (obj == null) continue;
             source.Name = obj.Name;
+            source.Cuid = obj.Cuid;
             source.OpenDocumentLink = obj.OpenDocumentLink;
         }
         if (publication.SourceDocuments.FirstOrDefault(s => s.Name != null) is { } first)
