@@ -23,6 +23,10 @@ public interface IBoPlatformClient
     /// <summary>Exécute une requête CMS QueryBuilder en suivant les pages suivantes (« next ») et retourne toutes les entrées.</summary>
     Task<List<JsonElement>> CmsQueryAllPagesAsync(string token, string query, CancellationToken ct = default);
 
+    /// <summary>Récupère les pages HTML d'un document via raylight (/biprws/raylight/v1/documents/{cuid}/pages?mode=normal),
+    /// avec repli sur l'ID numérique si le CUID n'est pas reconnu.</summary>
+    Task<(byte[] Content, string ContentType)?> GetDocumentPagesAsync(string token, string cuid, int? id, CancellationToken ct = default);
+
     /// <summary>Exécute une requête CMS QueryBuilder et retourne la première entrée du résultat (JSON), sinon null.</summary>
     Task<JsonElement?> CmsQueryFirstAsync(string token, string query, CancellationToken ct = default);
 }

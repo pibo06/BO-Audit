@@ -120,7 +120,10 @@
                 <div class="card-body">
                     <h2 class="h6 text-muted">Informations</h2>
                     <ul class="list-unstyled small mb-0">
-                        <li>ID : @Publication.Id — CUID : @Publication.Cuid</li>
+                        <li>
+                            ID : @Publication.Id — CUID :
+                            <a asp-page="/Document" asp-route-cuid="@Publication.Cuid" asp-route-id="@Publication.Id" target="_blank" rel="noopener" title="Ouvrir le document dans un nouvel onglet">@Publication.Cuid</a>
+                        </li>
                         <li>Auteur : @Publication.Author</li>
                         <li>Type : Publication</li>
                         <li>Dernière modification : @Display.Date(Publication.Updated)</li>
