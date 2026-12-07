@@ -18,23 +18,23 @@ public sealed class DocumentModel : PageModel
         _logger = logger;
     }
 
-    public async Task<IActionResult> OnGetAsync(string cuid, int? id)
+    public async Task<IActionResult> OnGetAsync( int? id)
     {
         string? token = null;
         try
         {
             token = await _bo.LogonAsync();
-            var pages = await _bo.GetDocumentPagesAsync(token, cuid, id);
+            var pages = await _bo.GetDocumentPagesAsync(token, id);
             if (pages == null)
             {
-                _logger.LogWarning("Document {Cuid} (ID {Id}) introuvable via raylight", cuid, id);
-                return Content("Document introuvable sur la plateforme BO (CUID " + cuid + ").", "text/plain", Encoding.UTF8);
+                _logger.LogWarning("Document (ID {Id}) introuvable via raylight", id);
+                return Content("Document introuvable sur la plateforme BO (ID " + id + ").", "text/plain", Encoding.UTF8);
             }
             return File(pages.Value.Content, pages.Value.ContentType);
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "Erreur d'ouverture du document {Cuid} (ID {Id})", cuid, id);
+            _logger.LogError(ex, "Erreur d'ouverture du document (ID {Id})", id);
             return Content("Erreur lors de l'ouverture du document : " + ex.Message, "text/plain", Encoding.UTF8);
         }
         finally

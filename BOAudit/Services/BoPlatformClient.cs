@@ -188,23 +188,22 @@ public sealed class BoPlatformClient : IBoPlatformClient
             : null;
     }
 
-    public async Task<(byte[] Content, string ContentType)?> GetDocumentPagesAsync(string token, string cuid, int? id, CancellationToken ct = default)
+    public async Task<(byte[] Content, string ContentType)?> GetDocumentPagesAsync(string token, int? id, CancellationToken ct = default)
     {
         // Raylight : identification par CUID, avec repli sur l'ID numérique.
-        var references = new List<string> { $"documents/{Uri.EscapeDataString(cuid)}/pages?mode=normal" };
-        if (id is { } docId) references.Add($"documents/{docId}/pages?mode=normal");
+        var references = new List<string> { $"documents/{id}/pages?mode=normal" };
 
         foreach (var reference in references)
         {
             using var request = new HttpRequestMessage(HttpMethod.Get, "biprws/raylight/v1/" + reference);
             request.Headers.TryAddWithoutValidation("X-SAP-LogonToken", token);
-            request.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("text/html"));
+            request.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/pdf"));
 
             using var response = await _http.SendAsync(request, ct);
             if (!response.IsSuccessStatusCode) continue;
 
             var content = await response.Content.ReadAsByteArrayAsync(ct);
-            return (content, response.Content.Headers.ContentType?.MediaType ?? "text/html");
+            return (content, response.Content.Headers.ContentType?.MediaType ?? "application/pdf");
         }
         return null;
     }

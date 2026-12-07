@@ -97,9 +97,9 @@
                     <h2 class="h6 text-muted">Informations</h2>
                     <ul class="list-unstyled small mb-0">
                         <li>
-                            ID : @Planification.Id — CUID :
-                            <a asp-page="/Document" asp-route-cuid="@Planification.Cuid" asp-route-id="@Planification.Id" target="_blank" rel="noopener" title="Ouvrir le document dans un nouvel onglet">@Planification.Cuid</a>
+                            ID : <a asp-page="/Document" asp-route-id="@Planification.Id" target="_blank" rel="noopener" title="Ouvrir le document dans un nouvel onglet">@Planification.Id</a>
                         </li>
+                        <li>CUID : @Planification.Cuid</li>
                         <li>Auteur : @(string.IsNullOrEmpty(Planification.Author) ? "—" : Planification.Author)</li>
                         <li>Type : Planification (Webi)</li>
                         <li>Instances : @Planification.InstanceCount</li>
