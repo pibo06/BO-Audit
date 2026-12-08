@@ -100,9 +100,16 @@
                                         {
                                             <text>@planification.StaticEmails.Count</text>
                                         }
-                                        @if (!planification.UsesDynamicSmtpRecipients && planification.StaticEmails.Count == 0)
+                                        @if (!planification.UsesDynamicSmtpRecipients && planification.StaticEmails.Count == 0 && planification.FtpDestinations.Count == 0)
                                         {
                                             <text>—</text>
+                                        }
+                                        @if (planification.FtpDestinations.Count > 0)
+                                        {
+                                            <span class="badge bg-secondary"
+                                                  title="Envoi FTP : @string.Join(", ", planification.FtpDestinations.Select(f => f.Server))">
+                                                FTP : @planification.FtpDestinations.Count
+                                            </span>
                                         }
                                     </li>
                                     @if (planification.Error != null)

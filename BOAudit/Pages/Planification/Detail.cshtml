@@ -155,6 +155,43 @@
                     {
                         <p class="text-muted small">Aucune adresse e-mail statique configurée dans les destinations SMTP.</p>
                     }
+
+                    @if (Planification.FtpDestinations.Count > 0)
+                    {
+                        <h3 class="h6 mt-3">Envoi FTP (@Planification.FtpDestinations.Count destination(s))</h3>
+                        <div class="table-responsive">
+                            <table class="table table-sm table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Serveur</th>
+                                        <th>Port</th>
+                                        <th>Utilisateur</th>
+                                        <th>Mot de passe</th>
+                                        <th>Fichier(s) de sortie</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var ftp in Planification.FtpDestinations)
+                                    {
+                                        <tr>
+                                            <td>@ftp.Server</td>
+                                            <td>@(string.IsNullOrEmpty(ftp.Port) ? "—" : ftp.Port)</td>
+                                            <td>@(string.IsNullOrEmpty(ftp.Username) ? "—" : ftp.Username)</td>
+                                            @* Le mot de passe est masqué par l'API REST : on n'affiche que sa présence. *@
+                                            <td>@(string.IsNullOrEmpty(ftp.Password) ? "—" : "••••••••")</td>
+                                            <td>
+                                                @(ftp.OutputFiles.Count > 0 ? string.Join(", ", ftp.OutputFiles) : "—")
+                                                @if (ftp.AddFileExtension)
+                                                {
+                                                    <span class="text-muted small">(extension ajoutée)</span>
+                                                }
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
                 </div>
             </div>
         </div>

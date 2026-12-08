@@ -49,6 +49,9 @@ public sealed class BoPlanification
     /// <summary>Indique que les destinataires SMTP sont résolus dynamiquement (%SI_EMAIL_ADDRESS%).</summary>
     public bool UsesDynamicSmtpRecipients { get; set; }
 
+    /// <summary>Destinations FTP de la planification (serveur, identifiants, fichiers de sortie).</summary>
+    public List<BoFtpDestination> FtpDestinations { get; set; } = new();
+
     /// <summary>Erreur éventuelle rencontrée lors de l'enrichissement de cette planification.</summary>
     public string? Error { get; set; }
 }

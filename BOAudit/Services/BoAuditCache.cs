@@ -477,7 +477,8 @@ public sealed class BoAuditCache : IBoAuditCache
     /// <summary>Historique des instances d'un document planifié : requête cmsquery SI_ANCESTOR
     /// renvoyant les 20 dernières instances avec SI_STARTTIME, SI_ENDTIME et SI_SCHEDULE_STATUS.
     /// Certaines planifications ne portent pas leurs destinataires : ils ne figurent que dans le
-    /// SCHEDULING_INFO/SI_DESTINATIONS des instances ; on récupère ceux de la dernière instance qui en définit.</summary>
+    /// SCHEDULING_INFO/SI_DESTINATIONS des instances ; on récupère ceux de la dernière instance qui en définit,
+    /// destinations SMTP comme destinations FTP.</summary>
     private async Task LoadPlanificationHistoryAsync(string token, BoPlanification planification, SemaphoreSlim throttle, CancellationToken ct)
     {
         try
@@ -489,25 +490,35 @@ public sealed class BoAuditCache : IBoAuditCache
             }
             try
             {
-                string select = $"SELECT TOP 20 * FROM CI_INFOOBJECTS WHERE SI_INSTANCE=1 AND SI_KIND in ('Webi','Pdf') AND SI_PARENTID = {planification.Id}";
+                string select = $"SELECT TOP 20 * FROM CI_INFOOBJECTS WHERE SI_INSTANCE=1 AND SI_KIND in ('Webi','Pdf','Txt') AND SI_PARENTID = {planification.Id}";
 
                 List<JsonElement> entries;
                 entries = await _bo.CmsQueryAsync(token, select, ct);
 
-                // Destinataires effectifs par instance (destinations SMTP du SCHEDULING_INFO de l'instance).
+                // Destinataires effectifs par instance (destinations SMTP du SCHEDULING_INFO de l'instance),
+                // et destinations FTP par instance (CrystalEnterprise.Ftp).
                 var emailsParInstance = new Dictionary<int, List<string>>();
+                var ftpParInstance = new Dictionary<int, List<BoFtpDestination>>();
                 foreach (var entry in entries)
                 {
                     var id = (int?)GetNumber(entry, "SI_ID") ?? 0;
                     if (id == 0) continue;
                     var emails = new List<string>();
+                    var ftps = new List<BoFtpDestination>();
                     foreach (var destination in ReadArray(entry, "SCHEDULING_INFO", "SI_DESTINATIONS"))
                     {
+                        if (GetString(destination, "SI_PROGID") == "CrystalEnterprise.Ftp")
+                        {
+                            var ftp = ParseFtpDestination(destination);
+                            if (ftp != null) ftps.Add(ftp);
+                            continue;
+                        }
                         if (!destination.TryGetProperty("SI_DEST_SCHEDULEOPTIONS", out var options)) continue;
                         emails.AddRange(ReadValues(options, "SI_MAIL_ADDRESSES"));
                         emails.AddRange(ReadValues(options, "SI_MAIL_CC"));
                     }
                     emailsParInstance[id] = emails;
+                    ftpParInstance[id] = ftps;
                 }
 
                 planification.History = entries
@@ -518,6 +529,7 @@ public sealed class BoAuditCache : IBoAuditCache
 
                 // Destinataires de la dernière instance qui en définit (les plus récents en vigueur),
                 // en ne retenant que les instances à EndTime future ou dépassée de moins de 30 jours.
+                // Même logique pour les destinations FTP.
                 var minEndTime = DateTime.Now.AddDays(-30);
                 foreach (var instance in planification.History)
                 {
@@ -525,6 +537,14 @@ public sealed class BoAuditCache : IBoAuditCache
                     if (runTime is not { } time || time < minEndTime) continue;
                     if (!emailsParInstance.TryGetValue(instance.Id, out var emails) || emails.Count == 0) continue;
                     CollectStaticEmails(planification, emails);
+                    break;
+                }
+                foreach (var instance in planification.History)
+                {
+                    var runTime = instance.EndTime ?? instance.StartTime;
+                    if (runTime is not { } time || time < minEndTime) continue;
+                    if (!ftpParInstance.TryGetValue(instance.Id, out var ftps) || ftps.Count == 0) continue;
+                    foreach (var ftp in ftps) AddFtpDestination(planification, ftp);
                     break;
                 }
 
@@ -575,7 +595,51 @@ public sealed class BoAuditCache : IBoAuditCache
             CollectStaticEmails(planification, ReadValues(options, "SI_MAIL_CC"));
         }
 
+        // Destination(s) FTP : serveur, identifiants, fichiers de sortie
+        foreach (var destination in ReadArray(entry, "SCHEDULING_INFO", "SI_DESTINATIONS"))
+        {
+            if (GetString(destination, "SI_PROGID") != "CrystalEnterprise.Ftp") continue;
+            var ftp = ParseFtpDestination(destination);
+            if (ftp != null) AddFtpDestination(planification, ftp);
+        }
+
         return planification;
+    }
+
+    /// <summary>Décode une destination FTP (SI_PROGID = CrystalEnterprise.Ftp) : serveur, port,
+    /// identifiants et fichiers de sortie ; null si le bloc est absent ou sans serveur.</summary>
+    private static BoFtpDestination? ParseFtpDestination(JsonElement destination)
+    {
+        if (!destination.TryGetProperty("SI_DEST_SCHEDULEOPTIONS", out var options)) return null;
+        var server = GetString(options, "SI_SERVER_NAME");
+        if (string.IsNullOrEmpty(server)) return null;
+
+        return new BoFtpDestination
+        {
+            Server = server,
+            Port = GetString(options, "SI_PORT") ?? string.Empty,
+            Username = GetString(options, "SI_USERNAME") ?? string.Empty,
+            Password = GetString(options, "SI_PASSWORD"),
+            Account = GetString(options, "SI_ACCOUNT") ?? string.Empty,
+            AddFileExtension = GetBool(options, "SI_ADD_FILE_EXTENSION"),
+            OutputFiles = ReadValues(options, "SI_OUTPUT_FILES")
+                .Where(f => !string.IsNullOrWhiteSpace(f))
+                .ToList(),
+        };
+    }
+
+    /// <summary>Ajoute une destination FTP aux destinataires de la planification, sans doublon
+    /// (serveur + utilisateur + fichiers de sortie).</summary>
+    private static void AddFtpDestination(BoPlanification planification, BoFtpDestination ftp)
+    {
+        var files = string.Join("|", ftp.OutputFiles);
+        if (planification.FtpDestinations.Any(d =>
+                d.Server == ftp.Server
+                && d.Username == ftp.Username
+                && string.Join("|", d.OutputFiles) == files))
+        { return; }
+
+        planification.FtpDestinations.Add(ftp);
     }
 
     /// <summary>Résout le nom des dossiers parents des planifications par lots (requêtes cmsquery).</summary>
