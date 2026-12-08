@@ -1,0 +1,1376 @@
+query:"SELECT * FROM CI_INFOOBJECTS WHERE SI_HIDDEN_OBJECT=0 AND SI_IS_SCHEDULABLE=-1 AND SI_KIND='Webi' AND SI_LAST_SUCCESSFUL_INSTANCE_ID>0 AND SI_ID=245383"
+response : 
+{
+    "__metadata": {
+        "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+    },
+    "first": {
+        "__deferred": {
+            "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+        }
+    },
+    "last": {
+        "__deferred": {
+            "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+        }
+    },
+    "entries": [
+        {
+            "SI_DESCRIPTION": "",
+            "SI_READ_ONLY": false,
+            "SI_ID": 245383,
+            "SI_NAME": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus",
+            "SI_KEYWORD": "",
+            "SI_TABLE": 0,
+            "SI_HIDDEN_OBJECT": false,
+            "SI_FLAGS": 2050,
+            "SI_DSL_UNIVERSE": {
+                "SI_TOTAL": 1,
+                "1": 243353
+            },
+            "SI_OBTYPE": 347,
+            "SI_PUBLICATIONS": {
+                "SI_TOTAL": 0
+            },
+            "SI_SYSTEM_OBJECT": false,
+            "SI_IS_SCHEDULABLE": true,
+            "SI_OBJECT_IS_CONTAINER": false,
+            "SI_RUID": "AcKfi7Rd5iZLvM0ySyrJryY",
+            "SI_CHILDREN": 32,
+            "SI_OWNER": "thierry.guglielmi",
+            "SI_RUNNABLE_OBJECT": false,
+            "SI_PARENT_FOLDER": 245714,
+            "SI_COMPONENT": false,
+            "SI_APPLICATION_OBJECT": false,
+            "SI_INSTANCE_OBJECT": false,
+            "SI_GUID": "AcKfi7Rd5iZLvM0ySyrJryY",
+            "SI_INSTANCE": false,
+            "SI_SIZE": 630688,
+            "SI_VMS_OBJ_VERSION": 738,
+            "SI_CUID": "AcKfi7Rd5iZLvM0ySyrJryY",
+            "SI_PARENTID": 245714,
+            "SI_PLATFORM_SEARCH_CONTAINERS": {
+                "SI_TOTAL": 0
+            },
+            "SI_MACHINECHOICE": 0,
+            "SI_PLUGIN_OBJECT": false,
+            "SI_OWNERID": 9709,
+            "SI_UPDATE_TS": "21 août 2026 14:34",
+            "SI_SHAREDELEMENTS_OF_DATASOURCE": {
+                "SI_TOTAL": 0
+            },
+            "SI_CREATION_TIME": "5 déc. 2024 15:59",
+            "SI_KIND": "Webi",
+            "SI_PROGID_MACHINE": "CrystalEnterprise.Webi",
+            "SI_PROGID": "CrystalEnterprise.Webi",
+            "SI_PARENT_CUID": "AbMbkqnvjLhElBL.8XeLurI",
+            "SI_CONTENT_LOCALE": "fr_FR",
+            "SI_PARENT_FOLDER_CUID": "AbMbkqnvjLhElBL.8XeLurI",
+            "SI_SENDABLE": true,
+            "SI_SHORTCUTS": {
+                "SI_TOTAL": 0
+            },
+            "SI_UNIVERSE": {
+                "SI_TOTAL": 0
+            },
+            "SI_CRYPTOGRAPHIC_KEY": 100,
+            "SI_CORPORATE_CATEGORIES": {
+                "SI_TOTAL": 0
+            },
+            "SI_DOC_COMMON_CONNECTION": {
+                "SI_TOTAL": 0
+            },
+            "SI_PERSONAL_CATEGORIES": {
+                "SI_TOTAL": 0
+            },
+            "SI_DOC_FOLLOWERS": {
+                "SI_TOTAL": 0
+            },
+            "SI_EXCEL_OF_DOCUMENT": {
+                "SI_TOTAL": 0
+            },
+            "SI_TXT_OF_DOCUMENT": {
+                "SI_TOTAL": 0
+            },
+            "SI_WID_OF_DOCUMENT": {
+                "SI_TOTAL": 0
+            },
+            "SI_FHSQL_RELATIONAL_CONNECTION": {
+                "SI_TOTAL": 0
+            },
+            "SI_FILES": {
+                "SI_FILE1": "aedywoixi_1bo57tuo-guid[afg5uvqd79jjgvt1qlbhfow].wid",
+                "SI_VALUE1": 630688,
+                "SI_NUM_FILES": 1,
+                "SI_PATH": "frs://Input/a_135/190/003/245383/"
+            },
+            "SI_QAAWS": {
+                "SI_TOTAL": 0
+            },
+            "SI_DOCUMENTS_OF_WID": {
+                "SI_TOTAL": 0
+            },
+            "SI_BIVARIANTS_OF_DOCUMENT": {
+                "SI_TOTAL": 0
+            },
+            "SI_SHAREDELEMENTS_OF_DOCUMENT": {
+                "SI_TOTAL": 0
+            },
+            "SI_WEBI_DOC_PROPERTIES": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WEBI_DOC_PROPS><WEBI_PROP NAME=\"VERSION\" VALUE=\"1.0\"/><WEBI_PROP NAME=\"is_refresh_on_open\" VALUE=\"false\"/> <WEBI_DP DPNAME=\"Requête 1\" DPID=\"DP0\" DSNAME=\"NICE_DOSSIER_CLIENT_RLA\" DSID=\"DS0\"/> <WEBI_LOCALE>en_US</WEBI_LOCALE></WEBI_DOC_PROPS>",
+            "SI_HAS_CHILDREN": true,
+            "SI_TEMPLATE_CUID": "AeDyWoIxi_1Bo57Tuo.jP2A",
+            "SI_LAST_RUN_TIME": "7 déc. 2026 06:02",
+            "SI_LAST_SUCCESSFUL_INSTANCE_ID": 1356363,
+            "SI_SHARED_DOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_REFERRING_DOCS": {
+                "SI_TOTAL": 0
+            },
+            "SI_TENANT_ID": 0,
+            "SI_APPLICATIONS_WITH_DISCUSSION": {
+                "SI_TOTAL": 0
+            },
+            "SI_DOC_HAS_STREAMWORK_DISCUSSION": false,
+            "SI_SPECIFIC_KIND": "Webi",
+            "SI_SPECIFIC_PROGID": "CrystalEnterprise.Webi",
+            "SI_PERSISTENCY_QUERY": {
+                "SI_TOTAL": 0
+            },
+            "SI_AUTHOR": "thierry.guglielmi",
+            "SI_INFORMATIONCLASSIFICATION_LABEL": "",
+            "SI_ARTIFACTS_SCOPEBATCH": {
+                "SI_TOTAL": 0
+            },
+            "SI_AUTOSAVE_ORIGINAL_DOCID": 0,
+            "SI_ARTIFACTS_SCOPEBATCHDOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_SCOPEBATCHDOC_ARTIFACTS": {
+                "SI_TOTAL": 0
+            },
+            "SI_ARTIFACTS_SOURCEDOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_ROLES_ON_OBJECT": {
+                "SI_TOTAL": 0
+            },
+            "SI_SOURCEDOC_ARTIFACTS": {
+                "SI_TOTAL": 0
+            },
+            "SCHEDULING_INFO": {
+                "SI_RETRIES_ALLOWED": 0,
+                "SI_RETRY_INTERVAL": 1800,
+                "SI_DEPENDENCIES": {
+                    "SI_TOTAL": 0
+                },
+                "SI_NAME": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus",
+                "SI_SCHEDULE_TYPE": 2,
+                "SI_SCHEDULE_INTERVAL_MINUTES": 0,
+                "SI_SCHED_NOW": false,
+                "SI_SCHEDULE_INTERVAL_HOURS": 0,
+                "SI_SCHEDULE_INTERVAL_MONTHS": 0,
+                "SI_SCHEDULE_INTERVAL_NTHDAY": 0,
+                "SI_CLEANUP": false,
+                "SI_DESTINATIONS": {
+                    "SI_TOTAL": 1,
+                    "1": {
+                        "SI_DEST_SCHEDULEOPTIONS": {
+                            "SI_PORT": "21",
+                            "SI_PASSWORD": "********",
+                            "SI_USERNAME": "chahkcj-nice",
+                            "SI_OUTPUT_FILES": {
+                                "SI_TOTAL": 1,
+                                "1": "./to_import.csv"
+                            },
+                            "SI_ADD_FILE_EXTENSION": false,
+                            "SI_SERVER_NAME": "ftp.cluster031.hosting.ovh.net",
+                            "SI_ACCOUNT": ""
+                        },
+                        "SI_PROGID": "CrystalEnterprise.Ftp"
+                    }
+                },
+                "SI_TIMEZONE_ID": 0,
+                "SI_MULTIPASS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_OBJID": 245383,
+                "SI_ENDTIME": "21 oct. 2031 13:48",
+                "SI_TYPE": 347,
+                "SI_STARTTIME": "21 oct. 2021 06:00",
+                "SI_DEPENDANTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_SCHEDULE_INTERVAL_NDAYS": 1,
+                "SI_PROGID_SCHEDULE": "CrystalEnterprise.Txt",
+                "SI_NOTIFICATION": {
+                    "SI_DESTINATION_FAILURE": {
+                        "SI_TOTAL": 1,
+                        "1": {
+                            "SI_DEST_SCHEDULEOPTIONS": {},
+                            "SI_PROGID": "CrystalEnterprise.Smtp"
+                        }
+                    },
+                    "SI_DESTINATION_SUCCESS": {
+                        "SI_TOTAL": 0
+                    }
+                }
+            },
+            "PROCESSING_INFO": {
+                "SI_PRECACHE_HTML": false,
+                "SI_PRECACHE_PDF": false,
+                "SI_PRECACHE_XLS": false,
+                "SI_REFRESH": false,
+                "SI_WEBI_PROMPTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_HAS_PROMPTS": false,
+                "SI_DELIVERY_IF_SUCCESSFUL_REFRESH": false,
+                "SI_OBJID": 245383,
+                "SI_FILES": {
+                    "SI_FILE1": "aedywoixi_1bo57tuo-guid[afg5uvqd79jjgvt1qlbhfow].wid",
+                    "SI_VALUE1": 630688,
+                    "SI_NUM_FILES": 1,
+                    "SI_PATH": "frs://Input/a_135/190/003/245383/"
+                },
+                "SI_PROMPT_USER_VIEWING": false,
+                "SI_SCHEDULING_DELIVERY_RULES": {},
+                "SI_PRECACHE_OUTPUTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_FORMAT_INFO": {
+                    "SI_CHARACTER_SET": "UTF-8",
+                    "SI_IS_SEP_CSV_PERDP": false,
+                    "SI_TEXT_QUALIFIER": "\"",
+                    "SI_COLUMN_DELIMITER": ",",
+                    "SI_FORMAT": "CSV"
+                }
+            }
+        }
+    ]
+}
+
+Les children de l'ID : 245383 retournent : 
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title type="text">Enfants de Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+    <updated>2026-12-08T09:29:27.515Z</updated>
+    <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/245383/children?page=1&amp;pagesize=50" rel="self"></link>
+    <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/245383/children?page=1&amp;pagesize=50" rel="first"></link>
+    <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/245383/children?page=1&amp;pagesize=50" rel="last"></link>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2024-12-12T16:55:04.977Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/246739" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AT88_KZ5eAhFtYGyRBJHT1s</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">246739</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-09T05:01:17.511Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1307856" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AVunDOA.LctBnDfsG.2qV9Y</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1307856</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-10T05:01:51.003Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1308819" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">Aasop5tm6vpGltFgVR6mww4</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1308819</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-11T05:02:05.842Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1309722" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">Ab7S4meuX.NDiCzJ2flfxTg</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1309722</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-12T05:01:47.710Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1310460" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ASKYLNDj4GxCmFU1alZeStw</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1310460</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-13T05:01:26.482Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1311287" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ATZ3B_sJB3tHmhSybgmDPMM</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1311287</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-14T05:03:25.836Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1312057" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AVFlFFB6D7NFvJPb.ArhgJA</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1312057</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-15T05:02:51.891Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1312789" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AQxL59eF36hJnE4.fcoJqgM</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1312789</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-16T05:01:49.720Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1313770" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ATo9jd5VVfdCmn5EWlURpMY</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1313770</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-17T05:01:52.224Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1314808" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AVIJn2odRpFDhdcVuAt2scA</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1314808</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-18T05:02:02.650Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1315706" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AdxxCUz502tOt0BxDXhBZNE</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1315706</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-19T05:01:32.371Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1316513" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AZRcqrwltjlIrFnA2lCkd60</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1316513</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-20T05:02:05.975Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1318959" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ATusJjHQXOtChB9ma4A1WwQ</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1318959</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-21T05:02:26.210Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1329238" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">Afbn7Za7cqBChAUdwIk1_S8</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1329238</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-22T05:02:08.677Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1339294" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AYABHis.boRNteUaE3oHkNQ</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1339294</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-23T05:01:41.323Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1343952" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AQMfTnwdyUFPvZM1ugvXylk</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1343952</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-24T05:02:07.076Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1344927" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AR9n2owPlYNHpBZgWBlGD_A</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1344927</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-25T05:01:44.142Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1345891" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ASAu9zc_g19Krbyax_6ZSpg</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1345891</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-26T05:01:35.159Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1346812" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AeahPFr7MYJGmiqBi3Bx5H4</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1346812</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-27T05:01:36.198Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1347725" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">Aaz7a0u6tYdBuXBaSkQEy0s</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1347725</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-28T05:03:12.670Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1348629" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ARlDhZZKMHNBubSMHB2umK8</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1348629</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-29T05:03:32.800Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1349361" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AeTjrkxjWENEtv1FoaEwwZo</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1349361</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-11-30T05:01:24.762Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1350310" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AV06Lls1ZYBOnvtzoXsrXoo</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1350310</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-12-01T05:01:27.109Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1351227" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AfYmZjYPyuFPs2tx_wj9_Z8</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1351227</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-12-02T05:01:00.775Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1352118" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AWIEGbzjk4JKjXWb_NzNHks</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1352118</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-12-03T05:01:42.019Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1352960" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AflgTHAFt.dPg3nvtv9Fp.w</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1352960</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-12-04T05:01:25.672Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1353770" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ATBrAMqvq0RPm_7tTpKhUqM</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1353770</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-12-05T05:03:07.295Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1354635" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ARqC1CvjgTZOjl_ZeH35Pqc</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1354635</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-12-06T05:02:11.752Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1355406" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">ASPhB9NEHdZCl2eeWfS7dGw</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1355406</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-12-07T05:02:04.980Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1356363" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AcG6ZELXcXNOlNvjGBdoszU</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1356363</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2026-12-08T05:02:11.735Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/1357356" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AePoPcddJzZEtsl4AcGU.Ks</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">1357356</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+    <entry>
+        <title type="text">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour ShareLock</title>
+        <author>
+            <name>thierry.guglielmi</name>
+            <uri>http://bo.lignesdazur.fr:8080/biprws/v1/infostore/9709</uri>
+        </author>
+        <updated>2023-07-11T06:24:31.853Z</updated>
+        <link href="http://bo.lignesdazur.fr:8080/biprws/v1/infostore/244239" rel="alternate"></link>
+        <content type="application/xml">
+            <attrs xmlns="http://www.sap.com/rws/bip">
+                <attr name="cuid" type="string">AbVkfxQ7vYJBnw2jN2f7EdI</attr>
+                <attr name="name" type="string">Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour ShareLock</attr>
+                <attr name="description" type="string"></attr>
+                <attr name="id" type="string">244239</attr>
+                <attr name="type" type="string">Txt</attr>
+            </attrs>
+        </content>
+    </entry>
+</feed>
+
+
+Le childer 1357356 s'est treminé en erreur :
+
+    "query":"SELECT * FROM CI_INFOOBJECTS WHERE SI_HIDDEN_OBJECT=0 AND SI_IS_SCHEDULABLE=-1  AND SI_ID=1357356"
+
+{
+    "__metadata": {
+        "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+    },
+    "first": {
+        "__deferred": {
+            "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+        }
+    },
+    "last": {
+        "__deferred": {
+            "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+        }
+    },
+    "entries": [
+        {
+            "SI_DESCRIPTION": "",
+            "SI_READ_ONLY": false,
+            "SI_ID": 1357356,
+            "SI_NAME": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus",
+            "SI_KEYWORD": "",
+            "SI_TABLE": 0,
+            "SI_HIDDEN_OBJECT": false,
+            "SI_FLAGS": 3330,
+            "SI_PSS_SERVICE": "WebIJavaSchedulingService",
+            "SI_OBTYPE": 262,
+            "SI_PUBLICATIONS": {
+                "SI_TOTAL": 0
+            },
+            "SI_SYSTEM_OBJECT": false,
+            "SI_IS_SCHEDULABLE": true,
+            "SI_OBJECT_IS_CONTAINER": false,
+            "SI_RUID": "AePoPcddJzZEtsl4AcGU.Ks",
+            "SI_CHILDREN": 0,
+            "SI_OWNER": "thierry.guglielmi",
+            "SI_RUNNABLE_OBJECT": false,
+            "SI_PARENT_FOLDER": 245714,
+            "SI_COMPONENT": false,
+            "SI_APPLICATION_OBJECT": false,
+            "SI_INSTANCE_OBJECT": true,
+            "SI_DOC_SENDER": "thierry.guglielmi",
+            "SI_GUID": "AePoPcddJzZEtsl4AcGU.Ks",
+            "SI_INSTANCE": true,
+            "SI_SIZE": 561188,
+            "SI_CUID": "AePoPcddJzZEtsl4AcGU.Ks",
+            "SI_PARENTID": 245383,
+            "SI_PLATFORM_SEARCH_CONTAINERS": {
+                "SI_TOTAL": 0
+            },
+            "SI_MACHINECHOICE": 0,
+            "SI_PLUGIN_OBJECT": false,
+            "SI_DOCUMENTS_OF_TXT": {
+                "SI_TOTAL": 0
+            },
+            "SI_OWNERID": 9709,
+            "SI_UPDATE_TS": "8 déc. 2026 06:02",
+            "SI_SHAREDELEMENTS_OF_DATASOURCE": {
+                "SI_TOTAL": 0
+            },
+            "SI_CREATION_TIME": "8 déc. 2026 06:00",
+            "SI_KIND": "Txt",
+            "SI_PROGID_MACHINE": "CrystalEnterprise.Webi",
+            "SI_PROGID": "CrystalEnterprise.Txt",
+            "SI_PARENT_CUID": "AcKfi7Rd5iZLvM0ySyrJryY",
+            "SI_CONTENT_LOCALE": "fr_FR",
+            "SI_PARENT_FOLDER_CUID": "AbMbkqnvjLhElBL.8XeLurI",
+            "SI_RECURRING": false,
+            "SI_SENDABLE": true,
+            "SI_SHORTCUTS": {
+                "SI_TOTAL": 0
+            },
+            "SI_SCHEDULE_STATUS": 3,
+            "SI_UNIVERSE": {
+                "SI_TOTAL": 0
+            },
+            "SI_CRYPTOGRAPHIC_KEY": 100,
+            "SI_CORPORATE_CATEGORIES": {
+                "SI_TOTAL": 0
+            },
+            "SI_PERSONAL_CATEGORIES": {
+                "SI_TOTAL": 0
+            },
+            "SI_DOC_FOLLOWERS": {
+                "SI_TOTAL": 0
+            },
+            "SI_UISTATUS": 3,
+            "SI_STATUSINFO": {
+                "SI_TOTAL": 1,
+                "1": {
+                    "SI_RESOURCEID": 49454,
+                    "SI_SUBST_STRINGS": {
+                        "SI_TOTAL": 2,
+                        "1": "Les références de connexion fournies ne sont pas correctes.",
+                        "2": "CrystalEnterprise.Ftp"
+                    }
+                }
+            },
+            "SI_TRACELOG_CONTEXT": "{tick=0;depth=0;root={name={component=\"\";method=\"\";};id={host=\"\";pid=0;tid=0;data_id=0;step_id=0;};};caller={name={component=\"\";method=\"\";};id={host=\"\";pid=0;tid=0;data_id=0;step_id=0;};};callee={name={component=\"\";method=\"\";};id={host=\"\";pid=0;tid=0;data_id=0;step_id=0;};};vars=[];settings=[];passport=\"\";}",
+            "SI_FILES": {
+                "SI_FILE1": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus_192956737340512893-guid[7835700b-09fe-4ec4-832f-8d4ec686d8991].csv",
+                "SI_VALUE1": 3687817,
+                "SI_NUM_FILES": 1,
+                "SI_PATH": "frs://Output/a_044/182/020/1357356/"
+            },
+            "SI_ENDTIME": "8 déc. 2026 06:02",
+            "SI_DESTINATIONS_STATUS": {
+                "SI_STATUS_FTP": -1
+            },
+            "SI_STARTTIME": "8 déc. 2026 06:00",
+            "SI_WEBI_DOC_PROPERTIES": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WEBI_DOC_PROPS><WEBI_PROP NAME=\"VERSION\" VALUE=\"1.0\"/><WEBI_PROP NAME=\"is_refresh_on_open\" VALUE=\"false\"/> <WEBI_DP DPNAME=\"Requête 1\" DPID=\"DP0\" DSNAME=\"NICE_DOSSIER_CLIENT_RLA\" DSID=\"DS0\"/> </WEBI_DOC_PROPS>",
+            "SI_HAS_CHILDREN": false,
+            "SI_TEMPLATE_CUID": "AcKfi7Rd5iZLvM0ySyrJryY",
+            "SI_NEW_JOB_ID": 246739,
+            "SI_SHARED_DOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_REFERRING_DOCS": {
+                "SI_TOTAL": 0
+            },
+            "SI_TENANT_ID": 0,
+            "SI_APPLICATIONS_WITH_DISCUSSION": {
+                "SI_TOTAL": 0
+            },
+            "SI_DOC_HAS_STREAMWORK_DISCUSSION": false,
+            "SI_SPECIFIC_KIND": "Txt",
+            "SI_SPECIFIC_PROGID": "CrystalEnterprise.Txt",
+            "SI_DOC_UNFOLLOWERS": {
+                "SI_TOTAL": 0
+            },
+            "SI_AUTHOR": "thierry.guglielmi",
+            "SI_ARTIFACTS_SCOPEBATCH": {
+                "SI_TOTAL": 0
+            },
+            "SI_AUTOSAVE_ORIGINAL_DOCID": 0,
+            "SI_ARTIFACTS_SCOPEBATCHDOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_SCOPEBATCHDOC_ARTIFACTS": {
+                "SI_TOTAL": 0
+            },
+            "SI_ARTIFACTS_SOURCEDOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_ROLES_ON_OBJECT": {
+                "SI_TOTAL": 0
+            },
+            "SI_SOURCEDOC_ARTIFACTS": {
+                "SI_TOTAL": 0
+            },
+            "SCHEDULING_INFO": {
+                "SI_SCHEDULE_FLAGS": 0,
+                "SI_NAME": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus",
+                "SI_SCHEDULE_TYPE": 2,
+                "SI_SCHEDULE_INTERVAL_MINUTES": 0,
+                "SI_SCHEDULE_INTERVAL_HOURS": 0,
+                "SI_SCHEDULE_INTERVAL_MONTHS": 0,
+                "SI_SCHEDULE_INTERVAL_NTHDAY": 0,
+                "SI_DESTINATIONS": {
+                    "SI_TOTAL": 1,
+                    "1": {
+                        "SI_DESTINATION_FORMATS": {
+                            "SI_TOTAL": 0
+                        },
+                        "SI_DEST_SCHEDULEOPTIONS": {
+                            "SI_PORT": "21",
+                            "SI_PASSWORD": "********",
+                            "SI_USERNAME": "chahkcj-nice",
+                            "SI_OUTPUT_FILES": {
+                                "SI_TOTAL": 1,
+                                "1": "./to_import.csv"
+                            },
+                            "SI_ADD_FILE_EXTENSION": false,
+                            "SI_SERVER_NAME": "ftp.cluster031.hosting.ovh.net",
+                            "SI_ACCOUNT": ""
+                        },
+                        "SI_PROGID": "CrystalEnterprise.Ftp"
+                    }
+                },
+                "SI_MULTIPASS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_PROGID_SCHEDULE": "CrystalEnterprise.Txt",
+                "SI_MACHINE_USED": "VSAP81.AdaptiveJobServer",
+                "SI_PID": 13772,
+                "SI_RETRIES_ALLOWED": 0,
+                "SI_RETRIES_ATTEMPTED": 0,
+                "SI_RETRY_INTERVAL": 1800,
+                "SI_DEPENDENCIES": {
+                    "SI_TOTAL": 0
+                },
+                "SI_RUN_ON_TEMPLATE": {
+                    "SI_NUM_TEMPLATE_DAYS": 0
+                },
+                "SI_SCHED_NOW": false,
+                "SI_CLEANUP": false,
+                "SI_SUBMITTER": "thierry.guglielmi",
+                "SI_SUBMITTERID": 9709,
+                "SI_SERVER_IOR": "IOR:010000003100000049444c3a696d672e73656167617465736f6674776172652e636f6d2f4f5343412f4f53434169702f494a6f623a332e3000000000010000000000000092000000000102000000001a56532d415038312e6c69676e657364617a75722e6c6f63616c00d64d00000035abacab313137393637303630343900000000000000000000000000000000005f526f6f74504f410000cafebabe6b178f01000000010000000000000100000001000000240000000000010001000000030001002000010109000101000001010900000001000101000000",
+                "SI_TIMEZONE_ID": 0,
+                "SI_OUTCOME": 2,
+                "SI_OBJID": 1357356,
+                "SI_PROGRESS": 3,
+                "SI_ENDTIME": "10 déc. 2026 06:00",
+                "SI_TYPE": 262,
+                "SI_STARTTIME": "21 oct. 2021 06:00",
+                "SI_DEPENDANTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_APS_NAME": "VS-AP81.lignesdazur.local:6400",
+                "SI_APS_STARTIME": "26 nov. 2026 11:51",
+                "SI_SCHEDULE_INTERVAL_NDAYS": 1,
+                "SI_NOTIFICATION": {
+                    "SI_DESTINATION_FAILURE": {
+                        "SI_TOTAL": 1,
+                        "1": {
+                            "SI_DEST_SCHEDULEOPTIONS": {},
+                            "SI_PROGID": "CrystalEnterprise.Smtp"
+                        }
+                    },
+                    "SI_DESTINATION_SUCCESS": {
+                        "SI_TOTAL": 0
+                    }
+                }
+            },
+            "PROCESSING_INFO": {
+                "SI_PRECACHE_HTML": false,
+                "SI_PRECACHE_PDF": false,
+                "SI_PRECACHE_XLS": false,
+                "SI_WEBI_PROMPTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_HAS_PROMPTS": false,
+                "SI_OBJID": 1357356,
+                "SI_FILES": {
+                    "SI_FILE1": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus_192956737340512893-guid[7835700b-09fe-4ec4-832f-8d4ec686d8991].csv",
+                    "SI_VALUE1": 3687817,
+                    "SI_NUM_FILES": 1,
+                    "SI_PATH": "frs://Output/a_044/182/020/1357356/"
+                },
+                "SI_PREFERRED_VIEWING_LOCALE": "fr_FR",
+                "SI_PROMPT_USER_VIEWING": false,
+                "SI_SCHEDULING_DELIVERY_RULES": {
+                    "SI_TOTAL": 0,
+                    "SI_DELIVERY_IF_CONTAINS_DATA": {
+                        "SI_TOTAL": 0,
+                        "SI_WANTED_STATUS": 14,
+                        "SI_VALUE": false
+                    },
+                    "SI_DELIVERY_IF_SUCCESSFUL_REFRESH": {
+                        "SI_TOTAL": 0,
+                        "SI_WANTED_STATUS": 14,
+                        "SI_VALUE": false
+                    }
+                },
+                "SI_PRECACHE_OUTPUTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_LOCALE": "fr_FR",
+                "SI_FORMAT_INFO": {
+                    "SI_CHARACTER_SET": "UTF-8",
+                    "SI_IS_SEP_CSV_PERDP": false,
+                    "SI_TEXT_QUALIFIER": "\"",
+                    "SI_COLUMN_DELIMITER": ";",
+                    "SI_FORMAT": "CSV"
+                }
+            }
+        }
+    ]
+}
+
+le children précédent était ok : 
+
+query:"SELECT * FROM CI_INFOOBJECTS WHERE SI_HIDDEN_OBJECT=0 AND SI_IS_SCHEDULABLE=-1  AND SI_ID=1356363"
+response : 
+
+{
+    "__metadata": {
+        "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+    },
+    "first": {
+        "__deferred": {
+            "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+        }
+    },
+    "last": {
+        "__deferred": {
+            "uri": "http://bo.lignesdazur.fr:8080/biprws/v1/cmsquery?page=1&pagesize=10"
+        }
+    },
+    "entries": [
+        {
+            "SI_DESCRIPTION": "",
+            "SI_READ_ONLY": false,
+            "SI_ID": 1356363,
+            "SI_NAME": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus",
+            "SI_KEYWORD": "",
+            "SI_TABLE": 0,
+            "SI_HIDDEN_OBJECT": false,
+            "SI_FLAGS": 3330,
+            "SI_PSS_SERVICE": "WebIJavaSchedulingService",
+            "SI_OBTYPE": 262,
+            "SI_PUBLICATIONS": {
+                "SI_TOTAL": 0
+            },
+            "SI_SYSTEM_OBJECT": false,
+            "SI_IS_SCHEDULABLE": true,
+            "SI_OBJECT_IS_CONTAINER": false,
+            "SI_RUID": "AcG6ZELXcXNOlNvjGBdoszU",
+            "SI_CHILDREN": 0,
+            "SI_OWNER": "thierry.guglielmi",
+            "SI_RUNNABLE_OBJECT": false,
+            "SI_PARENT_FOLDER": 245714,
+            "SI_COMPONENT": false,
+            "SI_APPLICATION_OBJECT": false,
+            "SI_INSTANCE_OBJECT": true,
+            "SI_DOC_SENDER": "thierry.guglielmi",
+            "SI_GUID": "AcG6ZELXcXNOlNvjGBdoszU",
+            "SI_INSTANCE": true,
+            "SI_SIZE": 561188,
+            "SI_CUID": "AcG6ZELXcXNOlNvjGBdoszU",
+            "SI_PARENTID": 245383,
+            "SI_PLATFORM_SEARCH_CONTAINERS": {
+                "SI_TOTAL": 0
+            },
+            "SI_MACHINECHOICE": 0,
+            "SI_PLUGIN_OBJECT": false,
+            "SI_DOCUMENTS_OF_TXT": {
+                "SI_TOTAL": 0
+            },
+            "SI_OWNERID": 9709,
+            "SI_UPDATE_TS": "7 déc. 2026 06:02",
+            "SI_SHAREDELEMENTS_OF_DATASOURCE": {
+                "SI_TOTAL": 0
+            },
+            "SI_CREATION_TIME": "7 déc. 2026 06:00",
+            "SI_KIND": "Txt",
+            "SI_PROGID_MACHINE": "CrystalEnterprise.Webi",
+            "SI_PROGID": "CrystalEnterprise.Txt",
+            "SI_PARENT_CUID": "AcKfi7Rd5iZLvM0ySyrJryY",
+            "SI_CONTENT_LOCALE": "fr_FR",
+            "SI_PARENT_FOLDER_CUID": "AbMbkqnvjLhElBL.8XeLurI",
+            "SI_RECURRING": false,
+            "SI_SENDABLE": true,
+            "SI_SHORTCUTS": {
+                "SI_TOTAL": 0
+            },
+            "SI_SCHEDULE_STATUS": 1,
+            "SI_UNIVERSE": {
+                "SI_TOTAL": 0
+            },
+            "SI_CRYPTOGRAPHIC_KEY": 100,
+            "SI_CORPORATE_CATEGORIES": {
+                "SI_TOTAL": 0
+            },
+            "SI_PERSONAL_CATEGORIES": {
+                "SI_TOTAL": 0
+            },
+            "SI_DOC_FOLLOWERS": {
+                "SI_TOTAL": 0
+            },
+            "SI_UISTATUS": 1,
+            "SI_STATUSINFO": {},
+            "SI_TRACELOG_CONTEXT": "{tick=0;depth=0;root={name={component=\"\";method=\"\";};id={host=\"\";pid=0;tid=0;data_id=0;step_id=0;};};caller={name={component=\"\";method=\"\";};id={host=\"\";pid=0;tid=0;data_id=0;step_id=0;};};callee={name={component=\"\";method=\"\";};id={host=\"\";pid=0;tid=0;data_id=0;step_id=0;};};vars=[];settings=[];passport=\"\";}",
+            "SI_FILES": {
+                "SI_FILE1": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus_2339302198082222660-guid[170663ed-cbb8-4c85-8e09-fc7013d987c31].csv",
+                "SI_VALUE1": 3661553,
+                "SI_NUM_FILES": 1,
+                "SI_PATH": "frs://Output/a_075/178/020/1356363/"
+            },
+            "SI_ENDTIME": "7 déc. 2026 06:02",
+            "SI_DESTINATIONS_STATUS": {
+                "SI_STATUS_FTP": 1
+            },
+            "SI_STARTTIME": "7 déc. 2026 06:00",
+            "SI_WEBI_DOC_PROPERTIES": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WEBI_DOC_PROPS><WEBI_PROP NAME=\"VERSION\" VALUE=\"1.0\"/><WEBI_PROP NAME=\"is_refresh_on_open\" VALUE=\"false\"/> <WEBI_DP DPNAME=\"Requête 1\" DPID=\"DP0\" DSNAME=\"NICE_DOSSIER_CLIENT_RLA\" DSID=\"DS0\"/> </WEBI_DOC_PROPS>",
+            "SI_HAS_CHILDREN": false,
+            "SI_TEMPLATE_CUID": "AcKfi7Rd5iZLvM0ySyrJryY",
+            "SI_NEW_JOB_ID": 246739,
+            "SI_SHARED_DOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_REFERRING_DOCS": {
+                "SI_TOTAL": 0
+            },
+            "SI_TENANT_ID": 0,
+            "SI_APPLICATIONS_WITH_DISCUSSION": {
+                "SI_TOTAL": 0
+            },
+            "SI_DOC_HAS_STREAMWORK_DISCUSSION": false,
+            "SI_SPECIFIC_KIND": "Txt",
+            "SI_SPECIFIC_PROGID": "CrystalEnterprise.Txt",
+            "SI_DOC_UNFOLLOWERS": {
+                "SI_TOTAL": 0
+            },
+            "SI_AUTHOR": "thierry.guglielmi",
+            "SI_ARTIFACTS_SCOPEBATCH": {
+                "SI_TOTAL": 0
+            },
+            "SI_AUTOSAVE_ORIGINAL_DOCID": 0,
+            "SI_ARTIFACTS_SCOPEBATCHDOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_SCOPEBATCHDOC_ARTIFACTS": {
+                "SI_TOTAL": 0
+            },
+            "SI_ARTIFACTS_SOURCEDOC": {
+                "SI_TOTAL": 0
+            },
+            "SI_ROLES_ON_OBJECT": {
+                "SI_TOTAL": 0
+            },
+            "SI_SOURCEDOC_ARTIFACTS": {
+                "SI_TOTAL": 0
+            },
+            "SCHEDULING_INFO": {
+                "SI_SCHEDULE_FLAGS": 0,
+                "SI_NAME": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus",
+                "SI_SCHEDULE_TYPE": 2,
+                "SI_SCHEDULE_INTERVAL_MINUTES": 0,
+                "SI_SCHEDULE_INTERVAL_HOURS": 0,
+                "SI_SCHEDULE_INTERVAL_MONTHS": 0,
+                "SI_SCHEDULE_INTERVAL_NTHDAY": 0,
+                "SI_DESTINATIONS": {
+                    "SI_TOTAL": 1,
+                    "1": {
+                        "SI_DESTINATION_FORMATS": {
+                            "SI_TOTAL": 0
+                        },
+                        "SI_DEST_SCHEDULEOPTIONS": {
+                            "SI_PORT": "21",
+                            "SI_PASSWORD": "********",
+                            "SI_USERNAME": "chahkcj-nice",
+                            "SI_OUTPUT_FILES": {
+                                "SI_TOTAL": 1,
+                                "1": "./to_import.csv"
+                            },
+                            "SI_ADD_FILE_EXTENSION": false,
+                            "SI_SERVER_NAME": "ftp.cluster031.hosting.ovh.net",
+                            "SI_ACCOUNT": ""
+                        },
+                        "SI_PROGID": "CrystalEnterprise.Ftp"
+                    }
+                },
+                "SI_MULTIPASS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_PROGID_SCHEDULE": "CrystalEnterprise.Txt",
+                "SI_MACHINE_USED": "VSAP81.AdaptiveJobServer",
+                "SI_PID": 5872,
+                "SI_RETRIES_ALLOWED": 0,
+                "SI_RETRIES_ATTEMPTED": 0,
+                "SI_RETRY_INTERVAL": 1800,
+                "SI_DEPENDENCIES": {
+                    "SI_TOTAL": 0
+                },
+                "SI_RUN_ON_TEMPLATE": {
+                    "SI_NUM_TEMPLATE_DAYS": 0
+                },
+                "SI_SCHED_NOW": false,
+                "SI_CLEANUP": false,
+                "SI_SUBMITTER": "thierry.guglielmi",
+                "SI_SUBMITTERID": 9709,
+                "SI_SERVER_IOR": "IOR:010000003100000049444c3a696d672e73656167617465736f6674776172652e636f6d2f4f5343412f4f53434169702f494a6f623a332e3000000000010000000000000092000000000102000000001a56532d415038312e6c69676e657364617a75722e6c6f63616c00f24a00000035abacab313137393636313936323100000000000000000000000000000000005f526f6f74504f410000cafebabe6b163d65000000010000000000000100000001000000240000000000010001000000030001002000010109000101000001010900000001000101000000",
+                "SI_TIMEZONE_ID": 0,
+                "SI_OUTCOME": 1,
+                "SI_OBJID": 1356363,
+                "SI_PROGRESS": 3,
+                "SI_ENDTIME": "9 déc. 2026 06:00",
+                "SI_TYPE": 262,
+                "SI_STARTTIME": "21 oct. 2021 06:00",
+                "SI_DEPENDANTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_APS_NAME": "VS-AP81.lignesdazur.local:6400",
+                "SI_APS_STARTIME": "26 nov. 2026 11:51",
+                "SI_SCHEDULE_INTERVAL_NDAYS": 1,
+                "SI_NOTIFICATION": {
+                    "SI_DESTINATION_FAILURE": {
+                        "SI_TOTAL": 1,
+                        "1": {
+                            "SI_DEST_SCHEDULEOPTIONS": {},
+                            "SI_PROGID": "CrystalEnterprise.Smtp"
+                        }
+                    },
+                    "SI_DESTINATION_SUCCESS": {
+                        "SI_TOTAL": 0
+                    }
+                }
+            },
+            "PROCESSING_INFO": {
+                "SI_PRECACHE_HTML": false,
+                "SI_PRECACHE_PDF": false,
+                "SI_PRECACHE_XLS": false,
+                "SI_WEBI_PROMPTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_HAS_PROMPTS": false,
+                "SI_OBJID": 1356363,
+                "SI_FILES": {
+                    "SI_FILE1": "Liste Cartes avec Contrat Actif (Annuel ou Mensuel) pour Abribus_2339302198082222660-guid[170663ed-cbb8-4c85-8e09-fc7013d987c31].csv",
+                    "SI_VALUE1": 3661553,
+                    "SI_NUM_FILES": 1,
+                    "SI_PATH": "frs://Output/a_075/178/020/1356363/"
+                },
+                "SI_PREFERRED_VIEWING_LOCALE": "fr_FR",
+                "SI_PROMPT_USER_VIEWING": false,
+                "SI_SCHEDULING_DELIVERY_RULES": {
+                    "SI_TOTAL": 0,
+                    "SI_DELIVERY_IF_CONTAINS_DATA": {
+                        "SI_TOTAL": 0,
+                        "SI_WANTED_STATUS": 14,
+                        "SI_VALUE": false
+                    },
+                    "SI_DELIVERY_IF_SUCCESSFUL_REFRESH": {
+                        "SI_TOTAL": 0,
+                        "SI_WANTED_STATUS": 14,
+                        "SI_VALUE": false
+                    }
+                },
+                "SI_PRECACHE_OUTPUTS": {
+                    "SI_TOTAL": 0
+                },
+                "SI_LOCALE": "fr_FR",
+                "SI_FORMAT_INFO": {
+                    "SI_CHARACTER_SET": "UTF-8",
+                    "SI_IS_SEP_CSV_PERDP": false,
+                    "SI_TEXT_QUALIFIER": "\"",
+                    "SI_COLUMN_DELIMITER": ";",
+                    "SI_FORMAT": "CSV"
+                }
+            }
+        }
+    ]
+}
